@@ -15,6 +15,7 @@
   <img alt="Swift" src="https://img.shields.io/badge/Swift-native-E8703A?style=flat-square&logo=swift&logoColor=white&labelColor=0b0b0f">
   <img alt="Apple Silicon and Intel" src="https://img.shields.io/badge/universal-arm64%20%C2%B7%20x86__64-5CE65C?style=flat-square&labelColor=0b0b0f">
   <img alt="MIT" src="https://img.shields.io/badge/license-MIT-9B30FF?style=flat-square&labelColor=0b0b0f">
+  <img alt="installs" src="https://img.shields.io/github/downloads/pidoshva/crawler/total?style=flat-square&label=installs&color=5CE65C&labelColor=0b0b0f">
 </p>
 
 <br>
